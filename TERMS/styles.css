@@ -242,10 +242,6 @@ footer {
 
 /* Desktop layout */
 @media (min-width: 768px) {
-    .body-text {
-        font-size: 18px;
-    }
-
     main {
         padding-left: 2rem;
         padding-right: 2rem;
