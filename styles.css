@@ -1,5 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&family=Boldonse&display=swap');
 
+main {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+@media (min-width: 768px) {
+    main {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}   
+
 html {
     scroll-behavior: smooth;
 }
@@ -139,6 +151,16 @@ footer {
     border-color: #502419 !important;
     opacity: 1;
     margin: 0;
+}
+
+.about-section {
+    padding: 2rem 1rem;
+}
+
+@media (min-width: 768px) {
+    .about-section {
+        padding: 3rem 2rem;
+    }
 }
 
 .hero-content,
@@ -383,3 +405,16 @@ footer {
     transform: rotateY(180deg);
 }
 
+.navbar .container-fluid,
+footer .container-fluid {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+@media (min-width: 768px) {
+    .navbar .container-fluid,
+    footer .container-fluid {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
