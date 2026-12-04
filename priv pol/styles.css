@@ -23,7 +23,7 @@ body {
 .body-text {
     font-family: var(--body);
     color: var(--text);
-    font-size: 20px;
+    font-size: 16px;
 }
 
 h1 {
@@ -97,6 +97,7 @@ footer .container-fluid {
     margin-top: 0.75rem;
     margin-bottom: 1rem;
     line-height: 1.6;
+    overflow-wrap: anywhere;
 }
 
 .privacy-section ul,
@@ -111,7 +112,6 @@ footer .container-fluid {
     margin-bottom: 3rem;
 }
 
-/* Footer */
 .footer-text {
     color: #B5B5B5;
     font-size: 12px;
@@ -214,10 +214,6 @@ footer {
 
 /* Desktop layout */
 @media (min-width: 768px) {
-    .body-text {
-        font-size: 18px;
-    }
-
     main {
         padding-left: 2rem;
         padding-right: 2rem;
