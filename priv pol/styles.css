@@ -1,13 +1,14 @@
+
 @import url('https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&family=Boldonse&display=swap');
 
 :root {
-  --green: #82A375;
-  --brown: #502419;
-  --cream: #FFEDDA;
-  --text: #363636;
-  --grey: #B5B5B5;
-  --display: "Boldonse", sans-serif;
-  --body: "ABeeZee", sans-serif;
+    --green: #82A375;
+    --brown: #502419;
+    --cream: #FFEDDA;
+    --text: #363636;
+    --grey: #B5B5B5;
+    --display: "Boldonse", sans-serif;
+    --body: "ABeeZee", sans-serif;
 }
 
 body {
@@ -19,7 +20,7 @@ body {
     color: var(--text);
 }
 
-.body-text{
+.body-text {
     font-family: var(--body);
     color: var(--text);
     font-size: 20px;
@@ -31,8 +32,8 @@ h1 {
     font-weight: normal;
     letter-spacing: -.03em;
     font-size: 48px;
-    line-height: 1;
-    margin: 25px 0px 25px;
+    line-height: 1.2;
+    margin: 25px 0px;
     text-shadow: 2px 2px 0px rgb(255, 255, 255), 4px 5px 9px rgba(10, 10, 10, 0.295);
 }
 
@@ -42,19 +43,20 @@ h2 {
     font-weight: normal;
     letter-spacing: -.02em;
     font-size: 32px;
-    line-height: 1;
+    line-height: 1.3;
     margin: 15px 0px 5px;
     text-shadow: 2px 2px 3px rgba(255, 255, 255, 0.651);
 }
 
 p {
-  line-height: 1.5;
+    line-height: 1.5;
 }
 
 .navbar {
     background-color: #82A375;
     border-radius: 0 0 25px 25px;
     box-shadow: 0px 0px 15px #af7c70;
+    animation: fadeIn 0.8s ease-out;
 }
 
 .navbar .nav-link,
@@ -62,10 +64,14 @@ p {
     color: #FFFFFF !important;
 }
 
+.navbar .nav-item.body-text,
+.navbar .nav-link {
+    font-size: 16px;
+}
+
 dialog {
     background-color: #502419;
     border-radius: 20px;
-
 }
 
 main {
@@ -79,52 +85,45 @@ footer .container-fluid {
     padding-right: 2rem;
 }
 
-.arrow {
-    color: #502419;
-    font-size: 40px;
+.privacy-section {
+    margin-bottom: 2rem;
 }
 
-.size-select {
-    width: 70px;
-    border-color: #82A375;
-}
-
-
-
-
-.terms-section {
-    margin-bottom: 1.5rem;
-}
-
-.terms-section h2 {
+.privacy-section h2 {
     margin-bottom: 0.75rem;
 }
 
-.terms-section h3 {
-    margin-top: 1rem;
+.privacy-section p {
+    margin-top: 0.75rem;
+    margin-bottom: 1rem;
+    line-height: 1.6;
 }
 
-.terms-title {
+.privacy-section ul,
+.privacy-section ol {
+    padding-left: 2rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1.25rem;
+    line-height: 1.7;
+}
+
+.privacy-title {
     margin-bottom: 3rem;
 }
 
-
-
-
-
-.footer-text{
+/* Footer */
+.footer-text {
     color: #B5B5B5;
     font-size: 12px;
 }
 
 footer {
     background-color: #502419;
-
 }
+
 .footer-links {
     display: flex;
     gap: 20px;
-    
 }
 
 .footer-links a {
@@ -132,17 +131,95 @@ footer {
     text-decoration: underline;
 }
 
-.navbar .nav-item.body-text,
-.navbar .nav-link {
-    font-size: 16px;
-}
-
 /* Navbar Animation */
 @keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
-.navbar {
-    animation: fadeIn 0.8s ease-out;
+/* Mobile layout */
+@media (max-width: 767px) {
+
+    main {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    main .container,
+    main .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .privacy-title {
+        font-size: 30px;
+        line-height: 1.2;
+        margin-top: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .privacy-section h2 {
+        font-size: 22px;
+        line-height: 1.4;
+        margin-top: 1rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .body-text {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .privacy-section p {
+        margin-top: 0.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .privacy-section ul,
+    .privacy-section ol {
+        padding-left: 1.5rem;
+        margin-bottom: 1rem;
+        line-height: 1.6;
+    }
+
+    .privacy-section {
+        margin-bottom: 1.5rem;
+    }
+
+    .navbar .container-fluid,
+    footer .container-fluid {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .navbar-brand img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    footer .container-fluid {
+        text-align: center;
+    }
+}
+
+/* Desktop layout */
+@media (min-width: 768px) {
+    .body-text {
+        font-size: 18px;
+    }
+
+    main {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
 }
