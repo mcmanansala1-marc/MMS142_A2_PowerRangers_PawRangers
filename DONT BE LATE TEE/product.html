@@ -120,40 +120,43 @@
       <p class="price">₱499</p>
       <p class="ship">shipping calculated at checkout</p>
 
+<div class="field">
+    <span class="label" id="colorLabel">Color Options</span>
+
+    <div class="swatches" role="radiogroup" aria-labelledby="colorLabel">
+
+        <!-- Available color -->
+        <button class="swatch selected"
+            style="--c:#9dd3c4"
+            data-name="Teal"
+            role="radio"
+            aria-checked="true"
+            aria-label="Teal">
+        </button>
+
+        <!-- Sold out -->
+        <button class="swatch sold-out"
+            style="--c:#fff7e2"
+            data-name="Cream"
+            disabled
+            aria-label="Cream - Sold out">
+        </button>
+
+        <!-- Sold out -->
+        <button class="swatch sold-out"
+            style="--c:#ffd8f8"
+            data-name="Pink"
+            disabled
+            aria-label="Pink - Sold out">
+        </button>
+
+    </div>
+
+    <span class="chosen" id="colorName">Teal</span>
+</div>
+
       <div class="field">
-        <span class="label" id="colorLabel">Color Options</span>
-        <div class="swatches" role="radiogroup" aria-labelledby="colorLabel">
-        </div>
-      </div>
-    <!-- Available color -->
-    <button class="swatch selected"
-        style="--c:#9dd3c4"
-        data-name="Teal"
-        role="radio"
-        aria-checked="true"
-        aria-label="Teal">
-    </button>
-
-    <!-- Sold out -->
-    <button class="swatch sold-out"
-        style="--c:#fff7e2"
-        data-name="Cream"
-        disabled
-        aria-label="Cream - Sold out">
-    </button>
-
-    <!-- Sold out -->
-    <button class="swatch sold-out"
-        style="--c:#ffd8f8"
-        data-name="Pink"
-        disabled
-        aria-label="Pink - Sold out">
-    </button>
-
-<span class="chosen" id="colorName">Teal</span>
-
-      <div class="field">
-        <br><label class="label" for="size">Size</label>
+        <label class="label" for="size">Size</label>
         <div class="select-wrap">
           <select id="size">
             <option>XS</option><option>S</option><option>M</option>
